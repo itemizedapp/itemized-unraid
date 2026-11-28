@@ -3,7 +3,7 @@
   <Profile>
     Official Unraid Community Applications template repository for **Itemized** — self-hosted household inventory management, expiration tracking, barcode scanning, and direct Zebra ZPL label printing.
 
-    For bug reports, feature requests, and support, please open an issue on [GitHub](https://github.com/itemizedapp/itemized/issues).
+    For support, visit the [Unraid Support Thread](https://forums.unraid.net/topic/201462-support-itemized-self-hosted-pantry-home-inventory-management/), or open an issue on [GitHub](https://github.com/itemizedapp/itemized/issues) for bug reports and feature requests.
   </Profile>
   <Icon>https://raw.githubusercontent.com/itemizedapp/itemized/main/web/public/icon-512.png</Icon>
   <WebPage>https://itemizedapp.com</WebPage>
